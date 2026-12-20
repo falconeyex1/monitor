@@ -1,5 +1,5 @@
 {
-  "locServer": "https://spirit-wolf-passive-tribune.trycloudflare.com",
+  "locServer": "https://id-hub.takderi.workers.dev",
   "locSendSec": 5,
   "locIdleSec": 30,
   "locRouteSec": 30
