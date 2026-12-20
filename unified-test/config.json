@@ -1,0 +1,6 @@
+{
+  "locServer": "https://spirit-wolf-passive-tribune.trycloudflare.com",
+  "locSendSec": 5,
+  "locIdleSec": 30,
+  "locRouteSec": 30
+}
